@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Minimalist fitness tracking application with daily activity rings, workout logging, readiness metrics, and dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
